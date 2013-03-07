@@ -1,0 +1,14 @@
+* '''mediawiki_site''' - parameters for connection to [http://mediawiki.org Mediawiki] based sites.
+** Internal name of the site, for example: ''English wikipedia''
+** '''host''' - site url, for example: ''en.wikipedia.org''
+** '''path''' - path to wiki API, for example: ''/w/'', if full path is ''http://en.wikipedia.org/w/api.php''
+** '''pagepath''' - path to wiki pages, for example ''/wiki/'', if full path like ''http://en.wikipedia.org/wiki/Main_Page''
+** '''username''' - username for sign on
+** '''password''' - password for sign on
+** '''domain''' - domain name for corporate wikies
+* '''mediawiki_site_active''' - name of the default active site, for example: ''English wikipedia'', can be changed on the fly from context menu ('''Change active site''') or by shortcut, new selection will be saved in user settings
+* '''mediawiker_summary_postfix''' - Postfix for summary message on publishing, by default: ''(by SublimeText.Mediawiker)''
+* '''mediawiker_clipboard_as_defaultpagename''' - use clipboard data as page name by default (page opening dialogue), default: ''False''
+* '''mediawiker_newtab_ongetpage''' - open pages in new tab, default: ''True''
+* '''mediawiker_clearpagename_oninput''' - try to cut of page name from url in page opening dialogue, default: ''True''
+* '''mediawiker_pagelist_maxsize''' - size of history list of pulished pages, default: ''100''
