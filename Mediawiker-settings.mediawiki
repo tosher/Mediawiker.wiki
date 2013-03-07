@@ -11,4 +11,4 @@
 * '''mediawiker_clipboard_as_defaultpagename''' - use clipboard data as page name by default (page opening dialogue), default: ''False''
 * '''mediawiker_newtab_ongetpage''' - open pages in new tab, default: ''True''
 * '''mediawiker_clearpagename_oninput''' - try to cut of page name from url in page opening dialogue, default: ''True''
-* '''mediawiker_pagelist_maxsize''' - size of history list of pulished pages, default: ''100''
+* '''mediawiker_pagelist_maxsize''' - size of the history list of pulished pages, default: ''100''
