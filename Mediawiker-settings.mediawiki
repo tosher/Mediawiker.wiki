@@ -6,7 +6,7 @@
 ** '''username''' - username for sign on
 ** '''password''' - password for sign on
 ** '''domain''' - domain name for corporate wikies
-* '''mediawiki_site_active''' - name of the default active site, for example: ''English wikipedia'', can be changed on the fly from context menu ('''Change active site''') or by shortcut, new selection will be saved in user settings
+* '''mediawiki_site_active''' - name of the default active site, for example: ''English wikipedia'', can be changed on the fly from context menu ('''Change active site''') or by shortcut, new selection will be saved to user settings
 * '''mediawiker_summary_postfix''' - Postfix for summary message on publishing, by default: ''(by SublimeText.Mediawiker)''
 * '''mediawiker_clipboard_as_defaultpagename''' - use clipboard data as page name by default (page opening dialogue), default: ''False''
 * '''mediawiker_newtab_ongetpage''' - open pages in new tab, default: ''True''
