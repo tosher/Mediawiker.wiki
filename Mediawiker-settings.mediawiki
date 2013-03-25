@@ -14,4 +14,4 @@
 * '''mediawiker_pagelist_maxsize''' - size of the history list of pulished pages, default: ''100''
 * '''mediawiker_files_extension''' - extensions for mediawiki files, default: ["mediawiki", "wiki", "wikipedia", ""],
 * '''mediawiker_category_root''' - root category for list of available categories, default: "Category:Help",
-* '''mediawiker_mark_as_minor''' - mark changes as minor, default: false. Can be inverted on the fly by adding ! character to '''Summary'''.
+* '''mediawiker_mark_as_minor''' - mark changes as minor, default: false. Can be inverted on the fly by using ! character as prefix of the '''Summary'''.
