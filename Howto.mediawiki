@@ -3,7 +3,7 @@
 * ''Preferences/Package Settings/Mediawiker/Settings - Default''
 * ''Preferences/Package Settings/Mediawiker/Settings - User''
 # Copy all text from Default Settings to User Settings.
-# Add/Edit parameters for your wiki-site in '''mediawiki_site''' section. See [[Mediawiker settings]] page for description of parameters.
+# Add/Edit parameters (User Settings) for your wiki-site in '''mediawiki_site''' section. See [[Mediawiker settings]] page for description of parameters.
 # Set '''mediawiki_site_active''' parameter to the name of your wiki-site from '''mediawiki_site''' section (or you can change active site later from context menu).
 # Set other options, if needed.
 # Save settings (must be saved without errors!).
