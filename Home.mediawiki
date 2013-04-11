@@ -1,0 +1,4 @@
+Mediawiker is a plugin for Sublime Text 2 editor that adds possibility to use perfect Sublime Text as wiki editor on all mediawiki based sites, like wikipedia.org, and [http://www.mediawiki.org/wiki/Sites_using_MediaWiki/en many other].
+
+* [[Howto]]
+* [[Mediawiker settings]]
