@@ -3,4 +3,6 @@ Mediawiker is a plugin for perfect [http://www.sublimetext.com/2 Sublime Text 2]
 * [[Howto]]
 * [[Mediawiker settings]]
 
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/sublime_wiki_editor.png)
+
 
