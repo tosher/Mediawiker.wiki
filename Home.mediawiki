@@ -2,3 +2,5 @@ Mediawiker is a plugin for perfect [http://www.sublimetext.com/2 Sublime Text 2]
 
 * [[Howto]]
 * [[Mediawiker settings]]
+
+
