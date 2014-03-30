@@ -8,6 +8,9 @@
 ** '''domain''' - domain name for corporate wikies
 ** '''https''' - true/false (default: false)
 ** '''proxy_host''' - proxy server as host:port
+** '''use_http_auth''' - true/false (default: false) for using Basic/Digest authorization on http server
+** '''http_auth_login''' - login for http authorization
+** '''http_auth_password''' - password for http authorization
 * '''mediawiki_site_active''' - name of the default active site, for example: ''English wikipedia'', can be changed on the fly from context menu ('''Change active site''') or by shortcut, new selection will be saved to user settings
 * '''mediawiker_summary_postfix''' - Postfix for summary message on publishing, by default: ''(by SublimeText.Mediawiker)''
 * '''mediawiker_clipboard_as_defaultpagename''' - use clipboard data as page name by default (page opening dialogue), default: ''False''
