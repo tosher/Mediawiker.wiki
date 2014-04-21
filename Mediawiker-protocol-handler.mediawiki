@@ -29,7 +29,7 @@ Windows Registry Editor Version 5.00
 </pre>
 And run it.
 
-== Linux (Ununtu) ==
+== Linux (Ubuntu) ==
 Create a .desktop file
 * ''/usr/share/applications/mediawiker.desktop''
 
