@@ -1,0 +1,79 @@
+== Register protocol in mediawiki ==
+Add line to LocalSettings.php
+<source lang="php">
+$wgUrlProtocols[] = "mediawiker://";
+</source>
+
+After that we can, for example:
+
+Add link to sidebar:
+<pre>
+mediawiker://{{FULLPAGENAMEE}}|Edit in Sublime
+</pre>
+
+== Windows ==
+Create mediawiker.reg file:
+<pre>
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\mediawiker]
+@="URL:mediawiker Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\mediawiker\shell]
+
+[HKEY_CLASSES_ROOT\mediawiker\shell\open]
+
+[HKEY_CLASSES_ROOT\mediawiker\shell\open\command]
+@="PATH_TO_SUBLIME_DIR\\sublime_text.exe --command \"mediawiker_cli {\\\"url\\\": \\\"%1\\\"}\""
+</pre>
+And run it.
+
+== Linux ==
+Create a .desktop file
+* ''/usr/share/applications/mediawiker.desktop''
+
+<source lang="ini">
+[Desktop Entry]
+Name=Sublime Text 2 URL Handler
+GenericName=Text Editor
+Comment=Handle Mediawiker Scheme mediawiker://
+Exec=/home/your_username/mediawiker_handler %u
+Terminal=false
+Type=Application
+MimeType=x-scheme-handler/mediawiker;
+Icon=sublime-text
+Categories=TextEditor;Development;Utility;
+Name[en_US]=Sublime Text Mediawiker Scheme Handler
+</source>
+
+Don’t forget to replace '''your_username''' with the good one.
+
+Update the MIME-types database
+
+<pre>
+sudo update-desktop-database
+</pre>
+
+Create the mediawiker-handler file
+* ''~/bin/mediawiker-handler''
+
+<source lang="bash">
+#!/usr/bin/env bash
+
+/opt/sublime_text/sublime_text --command "mediawiker_cli {\"url\": \"$1\"}"
+</source>
+
+<pre>
+chmod +x mediawiker-handler
+</pre>
+
+=== Firefox ===
+Click on '''mediawiker://''' link and select '''mediawiker_handler''' as application
+
+=== Crome/Chromium ===
+<pre>
+sudo xdg-mime default mediawiker-handler.desktop x-scheme-handler/mediawiker
+</pre>
+
+Must works after click on '''mediawiker://''' link.
