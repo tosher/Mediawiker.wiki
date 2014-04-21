@@ -35,7 +35,7 @@ Create a .desktop file
 
 <source lang="ini">
 [Desktop Entry]
-Name=Sublime Text 2 URL Handler
+Name=Sublime Text Mediawiker Scheme Handler
 GenericName=Text Editor
 Comment=Handle Mediawiker Scheme mediawiker://
 Exec=/home/your_username/mediawiker_handler %u
