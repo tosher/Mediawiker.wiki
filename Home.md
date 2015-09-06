@@ -4,6 +4,10 @@ Mediawiker is a plugin for perfect [Sublime Text 2](http://www.sublimetext.com/2
 * [[Mediawiker settings]]
 * [[Mediawiker protocol handler]]
 
-![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/sublime_wiki_editor.png)
+Mediawiker_Dark color scheme:
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Dark.png)
+
+Mediawiker_Light color scheme:
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Light.png)
 
 
