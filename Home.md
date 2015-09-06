@@ -10,4 +10,11 @@ Mediawiker_Dark color scheme:
 Mediawiker_Light color scheme:
 ![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Light.png)
 
+Monokai Extended color scheme:
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Monokai_Extended.png)
 
+Monokai Extended Light color scheme:
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Monokai_Extended_Light.png)
+
+Twilight color scheme:
+![Subime Text Wiki editor plugin - Mediawiker](https://github.com/tosher/Mediawiker/wiki/Mediawiker_Twilight.png)
