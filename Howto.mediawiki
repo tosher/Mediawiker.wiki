@@ -1,4 +1,4 @@
-# Install plugin
+# Install the plugin
 # Open:
 * ''Preferences/Package Settings/Mediawiker/Settings - Default''
 * ''Preferences/Package Settings/Mediawiker/Settings - User''
